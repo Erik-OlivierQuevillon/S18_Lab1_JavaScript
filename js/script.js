@@ -1,9 +1,36 @@
 function genererContenu() {
   // Obtenir l'élément avec l'id démo et lui ajouter des éléments h2 et p
+  let demo = document.getElementById("demo");
+
+  demo.innerHTML = "";
+ 
+  let titre = document.getElementById("titre").value;
+  let contexte = document.getElementById("contenu").value;
+  let qty = document.getElementById("qty").value;
+  
+  
+  
+for(let i = 0; i<qty;i++) {
+  let h = document.createElement("h2");
+  let p = document.createElement("p");
+  h.textContent = titre + " " + i;
+  p.textContent = contexte + " " + i;
+  demo.appendChild(h);
+  demo.appendChild(p);
+}
+  
+  
+  
+  
+  
 }
   
 function changerStyle() {
   // Obtenir les éléments p qui sont sous le div demo et changer la couleur spécifiée dans l'input
+  let paragrapheCouleur = demo.getElementsByTagName("p");
+  let titreCouleur = demo.getElementsByTagName("h2");
+  paragraph.style.color = "red";
+  paragraph.style.backgroundColor = "blue";
 }
   
 function changerClassBoutons() {
